@@ -1,2 +1,2 @@
-- [서비스 소개]()
-- [사용된 기술과 선정 이유](https://github.com/yjglab/MuG/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B8%B0%ED%9A%8D-%EB%B0%B0%EA%B2%BD%EA%B3%BC-%EC%86%8C%EA%B0%9C)
+- [서비스 소개](https://github.com/yjglab/MuG/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B8%B0%ED%9A%8D-%EB%B0%B0%EA%B2%BD%EA%B3%BC-%EC%86%8C%EA%B0%9C)
+- [사용된 기술과 선정 이유]()
