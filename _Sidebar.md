@@ -1,2 +1,2 @@
-- [서비스 소개](https://github.com/yjglab/MuG/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B8%B0%ED%9A%8D-%EB%B0%B0%EA%B2%BD%EA%B3%BC-%EA%B8%B0%EB%8A%A5-%EC%86%8C%EA%B0%9C)
+- [서비스 기획 배경과 기능 소개](https://github.com/yjglab/MuG/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B8%B0%ED%9A%8D-%EB%B0%B0%EA%B2%BD%EA%B3%BC-%EA%B8%B0%EB%8A%A5-%EC%86%8C%EA%B0%9C)
 - [사용된 기술과 선정 이유](https://github.com/yjglab/MuG/wiki/%EC%82%AC%EC%9A%A9%EB%90%9C-%EA%B8%B0%EC%88%A0%EA%B3%BC-%EC%84%A0%EC%A0%95-%EC%9D%B4%EC%9C%A0)
